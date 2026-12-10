@@ -1,0 +1,42 @@
+{
+  "retrieval": {
+    "seed_candidate_mode": "query_entity_incidence",
+    "seed_top_k": 3,
+    "dense_seed_top_k": 3,
+    "sparse_seed_top_k": 3,
+    "entity_seed_top_k": 3,
+    "beam_size": 4,
+    "max_path_length": 5,
+    "top_paths": 20,
+    "top_docs": 50,
+    "doc_final_seed_weight": 1.0,
+    "doc_path_score_weight": 1.0,
+    "use_bridge": false,
+    "collapse_duplicate_titles": false,
+    "policy_action_mode": "entity_doc_pair",
+    "use_policy_scorer": true,
+    "policy_model_path": "./artifacts/paper/policy-checkpoint.pt",
+    "policy_embedding_path": "./artifacts/paper/policy-embeddings.npz",
+    "policy_trust_legacy": false,
+    "policy_use_history": true,
+    "policy_weight": 1.0
+  },
+  "embedder": {
+    "backend": "openai-compatible"
+  },
+  "extractor": {
+    "backend": "openai-compatible",
+    "cache_db_path": "./artifacts/cache/document-entities.sqlite"
+  },
+  "query_extractor": {
+    "backend": "openai-compatible",
+    "cache_db_path": "./artifacts/cache/query-entities.sqlite"
+  },
+  "reader": {
+    "max_context_tokens": 1024
+  },
+  "runtime": {
+    "cache_dir": "./artifacts/cache",
+    "output_dir": "./artifacts/output"
+  }
+}

@@ -1,0 +1,2 @@
+{"id":"q1","question":"Which engine did Ada Lovelace write notes about?","supporting_doc_ids":["ada","engine"]}
+{"id":"q2","question":"Which algorithm appeared in Lovelace Notes?","support_facts":[{"title":"Lovelace Notes","doc":"included an algorithm for Bernoulli numbers"},{"title":"Bernoulli Number Algorithm","doc":"early computer program"}]}

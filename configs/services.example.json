@@ -1,0 +1,11 @@
+{
+  "llm": {
+    "base_url": "",
+    "model": "",
+    "extra_body": {}
+  },
+  "embedding": {
+    "base_url": "",
+    "model": ""
+  }
+}

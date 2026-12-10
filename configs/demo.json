@@ -1,0 +1,29 @@
+{
+  "retrieval": {
+    "seed_candidate_mode": "query_entity_incidence",
+    "seed_top_k": 3,
+    "dense_seed_top_k": 3,
+    "sparse_seed_top_k": 3,
+    "entity_seed_top_k": 3,
+    "beam_size": 4,
+    "top_paths": 12,
+    "top_docs": 5,
+    "max_path_length": 5,
+    "doc_final_seed_weight": 1.0,
+    "doc_path_score_weight": 1.0,
+    "use_bridge": false,
+    "collapse_duplicate_titles": false,
+    "use_policy_scorer": false
+  },
+  "embedder": {
+    "backend": "hashing"
+  },
+  "extractor": {
+    "backend": "heuristic",
+    "cache_db_path": null
+  },
+  "runtime": {
+    "cache_dir": "./artifacts/cache",
+    "output_dir": "./artifacts/output"
+  }
+}
